@@ -6,12 +6,12 @@ Nach der SSH Verbindung:
 
 	
 Quellcode
-`
+> 
 cd /opt/iobroker 
 sudo iobroker stop
 sudo iobroker backup
 sudo iobroker start
-`
+> 
 
 Die Datei wird in Verzeichnis"/opt/iobroker/backups" gespeichert mit folgende Dateiname-Format:
 "[Datum]-[Uhrzeit]_backupiobroker.tar.gz"
