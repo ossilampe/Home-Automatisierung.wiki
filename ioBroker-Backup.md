@@ -6,12 +6,13 @@ Nach der SSH Verbindung:
 
 	
 Quellcode
-> 
-cd /opt/iobroker 
-sudo iobroker stop
-sudo iobroker backup
-sudo iobroker start
-> 
+
+ 
+* cd /opt/iobroker 
+* sudo iobroker stop
+* sudo iobroker backup
+* sudo iobroker start
+ 
 
 Die Datei wird in Verzeichnis"/opt/iobroker/backups" gespeichert mit folgende Dateiname-Format:
 "[Datum]-[Uhrzeit]_backupiobroker.tar.gz"
@@ -25,22 +26,16 @@ Bei eine neue Installation von ioBroker die Datei wieder in das Backups Ordner k
 
 	
 Quellcode
-1
-2
-3
-4
-5
-6
-7
-8
-cd /opt/iobroker
-sudo md backups
-sudo cp /quellOrden/[Datum]-[Uhrzeit]_backupiobroker.tar.gz /opt/iobroker/backups
-sudo iobroker stop
-sudo iobroker restore 0 (dann wird der letzte Backup automatisch gewählt falls mehrere gesichert wurden)
-sudo iobroker start all
-sudo iobroker start
-sudo iobroker upload all 
+
+
+* cd /opt/iobroker
+* sudo md backups
+* sudo cp /quellOrden/[Datum]-[Uhrzeit]_backupiobroker.tar.gz /opt/iobroker/backups
+* sudo iobroker stop
+* sudo iobroker restore 0 (dann wird der letzte Backup automatisch gewählt falls mehrere gesichert wurden)
+* sudo iobroker start all
+* sudo iobroker start
+* sudo iobroker upload all 
 
 
 In Backupdatei wird alles gesichert inkl. Scripts und VIS Visualisierungen außer gelogte Daten glaube ich.
